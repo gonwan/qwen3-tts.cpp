@@ -6,6 +6,7 @@
 #include <chrono>
 #include <cmath>
 #include <fstream>
+#include <sstream>
 #include <cstdint>
 #include <cstdlib>
 #include <algorithm>
